@@ -75,4 +75,4 @@ run="$PWD/openrua-mobile-demo/.openrua/runs/mobile-demo/$(date -u +%Y%m%dT%H%M%S
 
 `mobile_expanded_world_1cm.ply` 包含起点和新视角，`mobile_new_coverage_1cm.ply` 只包含起点点云未覆盖的体素。`scan.json` 保存每站实际位姿、时间戳和点数，`drive.jsonl` 保存逐步指令和反馈。停止的扫描可以在同一仿真实例中用原命令加 `--resume` 接续已经完成的站点。
 
-本机补采完成十个新位姿，覆盖台面两端、水槽、灶台、冰箱一侧和中央通道地面。融合结果有 587,374 个 1 cm 体素，其中 535,788 个在起点点云之外。起点 PLY 的 SHA-256 与补采前最后一次采集完全一致。
+本机补采完成十个新位姿，覆盖台面两端、水槽、灶台、冰箱一侧和中央通道地面。融合结果有 587,374 个 1 cm 体素，其中 535,788 个在起点点云之外。起点 PLY 的 SHA-256 与补采前最后一次采集完全一致。 [查看补采数据](observations/20261212T111022Z/README.md)
